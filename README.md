@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # 📝 Meeting Summarizer (Free & Local)
 
 A **real-time(ish) meeting summarizer** built with **open-source models** — no paid APIs required!  
